@@ -1,0 +1,12 @@
+{
+  "title": "Analysis code: Spatiotemporal and interrupted time-series analysis of university grade inflation in South Korea (2007-2025)",
+  "description": "Analysis code (R-INLA BYM2+RW1, ITS, sensitivity suite, and figure scripts) for dual-shock university grade inflation in South Korea (2007-2025). Code only; no raw or merged data included.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Kim, Seongdae",
+      "affiliation": "SNU College, Seoul National University"
+    }
+  ]
+}

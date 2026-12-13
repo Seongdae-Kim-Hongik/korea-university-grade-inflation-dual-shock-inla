@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this analysis code, please cite it using these metadata."
+type: software
+title: "Analysis code: Spatiotemporal and interrupted time-series analysis of university grade inflation in South Korea (2007-2025)"
+authors:
+  - family-names: "Kim"
+    given-names: "Seongdae"
+    affiliation: "SNU College, Seoul National University"
+    email: "kimsd@snu.ac.kr"
+version: "1.0.0"
+date-released: "2026-12-13"
+license: "MIT"
+repository-code: "https://github.com/Seongdae-Kim-Hongik/korea-university-grade-inflation-dual-shock-inla"
