@@ -8,7 +8,7 @@ This repository provides the **analysis and visualization code only** for reprod
 - **Author**: Seongdae Kim (Assistant Research Professor, SNU College, Seoul National University)
 - **Contact**: kimsd@snu.ac.kr
 - **License**: MIT
-- **Zenodo Archive DOI**: Zenodo software archive (MIT license; DOI linked upon Zenodo publication)
+- **Zenodo Archive DOI**: [10.5281/zenodo.25156599](https://doi.org/10.5281/zenodo.25156599)
 
 ## Data Policy (Code Only)
 In accordance with reproducibility and data-redistribution best practices, **no raw data, merged panels, result tables, or manuscript text** are included in this repository. All underlying administrative statistics are publicly obtainable from official South Korean government portals:
